@@ -98,7 +98,7 @@ _FRIENDLY_PROMPTS: dict[str, dict[str, str]] = {
         "client_id": "Client ID",
         "client_secret": "Client Secret",
         "token_url": "OAuth Token URL (e.g. https://na.uemauth.workspaceone.com/connect/token)",
-        "api_base_url": "UEM API Base URL (e.g. https://as1831.awmdm.com)",
+        "api_base_url": "UEM API Base URL (e.g. https://asXXXXX.awmdm.com)",
     },
     "horizon": {
         "username": "Horizon admin username",

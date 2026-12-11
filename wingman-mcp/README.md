@@ -547,7 +547,7 @@ For UEM, the original (unprefixed) env vars from before multi-product support co
 export WINGMAN_MCP_CLIENT_ID="your-client-id"
 export WINGMAN_MCP_CLIENT_SECRET="your-client-secret"
 export WINGMAN_MCP_TOKEN_URL="https://na.uemauth.workspaceone.com/connect/token"
-export WINGMAN_MCP_API_URL="https://as1831.awmdm.com"
+export WINGMAN_MCP_API_URL="https://asXXXXX.awmdm.com"
 ```
 
 (Equivalent to `WINGMAN_MCP_UEM_CLIENT_ID`, `WINGMAN_MCP_UEM_CLIENT_SECRET`, `WINGMAN_MCP_UEM_TOKEN_URL`, `WINGMAN_MCP_UEM_API_BASE_URL`.) Environment variables override credentials for all named environments and are best suited for single-environment setups.

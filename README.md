@@ -257,7 +257,7 @@ curl -s -X POST $BASE/admin/environments \
   -d '{"product":"uem","name":"prod","credentials":{
         "client_id":"your-client-id","client_secret":"your-client-secret",
         "token_url":"https://REGION.uemauth.workspaceone.com/connect/token",
-        "api_base_url":"https://as123.awmdm.com"}}' | jq .
+        "api_base_url":"https://asXXXXX.awmdm.com"}}' | jq .
 
 # Horizon (Connection Server)
 curl -s -X POST $BASE/admin/environments \
@@ -319,7 +319,7 @@ curl -s -X PUT $BASE/admin/environments/uem/prod \
   -H "X-Wingman-Admin-Key: $ADMIN" -H "Content-Type: application/json" \
   -d '{"credentials":{"client_id":"abc123","client_secret":"new-secret",
         "token_url":"https://REGION.uemauth.workspaceone.com/connect/token",
-        "api_base_url":"https://as123.awmdm.com"}}' | jq .
+        "api_base_url":"https://asXXXXX.awmdm.com"}}' | jq .
 
 # Promote to default
 curl -s -X POST $BASE/admin/environments/uem/dev/default \
